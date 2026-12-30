@@ -52,7 +52,7 @@ scikit-image==0.26.0
 shapely==2.1.2
 multi-storage-client[boto3]==0.48.0
 tensorstore==0.1.83
-pyarrow==24.0.0
+pyarrow==26.0.1
 
 # PyG CUDA wheels.  `uv sync` installs the `gnns` extra as CPU-only
 # builds (no CUDA toolchain at build time), so CUDA tensors fail with
